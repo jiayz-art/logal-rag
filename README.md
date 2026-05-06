@@ -381,7 +381,7 @@ DashScope
 
 提交 GitHub Issue
 
-邮箱：your.email@example.com
+邮箱：1968123554@qq.com
 
 开始使用​ → 从 快速开始
 部分开始您的 RAG 智能客服之旅！
